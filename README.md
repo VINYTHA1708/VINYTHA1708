@@ -214,7 +214,6 @@
 - Worked with maritime safety data covering **five years**, including data preprocessing, cleaning and visualization.
 - Explored NLP feature extraction, dimensionality reduction, clustering and machine learning classification using Python and scikit-learn.
 
-[View internship repository](https://github.com/VINYTHA1708/finiteloop-internship)
 
 ---
 
